@@ -1,0 +1,30 @@
+{
+    "files.autoSave": "onWindowChange",
+    "files.insertFinalNewline": true,
+    "files.eol": "\n",
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "[markdown]": {
+        "editor.defaultFormatter": "DavidAnson.vscode-markdownlint"
+    },
+    "[svg]": {
+        "editor.defaultFormatter": "redhat.vscode-xml"
+    },
+    "cSpell.enabled": false,
+    "git.autofetch": true,
+    "git.autofetchPeriod": 15,
+    "git.autoStash": true,
+    "git.autorefresh": true,
+    "git.pullTags": true,
+    "git.fetchOnPull": true,
+    "git.autoRepositoryDetection": true,
+    "scm.autoReveal": true,
+    "scm.countBadge": "all",
+    "scm.inputFontFamily": "monospace",
+    "scm.showChangeCountInOutgoing": true,
+    "scm.showIncomingChanges": "always",
+    "scm.showOutgoingChanges": "always",
+    "task.autoDetect": "on",
+    "editor.codeActionsOnSave": {
+        "source.fixAll.markdownlint": "explicit"
+    }
+}

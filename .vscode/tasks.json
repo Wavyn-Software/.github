@@ -1,0 +1,28 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Actualizar Repositorio",
+            "type": "shell",
+            "linux": {
+                "command": "bash scripts/git-update.sh"
+            },
+            "osx": {
+                "command": "bash scripts/git-update.sh"
+            },
+            "windows": {
+                "command": "powershell -ExecutionPolicy Bypass -NoProfile -File scripts/git-update.ps1"
+            },
+            "presentation": {
+                "reveal": "always",
+                "focus": true,
+                "panel": "dedicated",
+                "close": true
+            },
+            "problemMatcher": [],
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        }
+    ]
+}

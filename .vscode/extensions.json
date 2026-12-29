@@ -1,0 +1,9 @@
+{
+    "recommendations": [
+        "DavidAnson.vscode-markdownlint",
+        "esbenp.prettier-vscode",
+        "redhat.vscode-xml",
+        "usernamehw.errorlens",
+        "christian-kohler.path-intellisense"
+    ]
+}
