@@ -14,9 +14,10 @@ Twitch · Kick · YouTube · OBS Studio
 | :--- | :--- | :--- |
 | **[Wavyn - APP](https://github.com/Wavyn-Software/Wavyn-APP)** | OBS overlays, alerts and a single chat for all your platforms, running on your own PC. | [Download](https://bcknd.xtomanuel.dev/wavyn-app/download) |
 | **[Wavyn - Moderation](https://github.com/Wavyn-Software/Wavyn-Moderation)** | Moderate the channels of other streamers, with their chats, activity and history in one window. | [Download](https://bcknd.xtomanuel.dev/wavyn-moderation/download) |
-| **[Wavyn - Core](https://github.com/Wavyn-Software/Wavyn-Core)** | The React components, hooks and styles shared by both apps. | |
+| **[Wavyn - Droid](https://github.com/Wavyn-Software/Wavyn-Droid)** | Run Android apps on your PC and use them as video sources in OBS. | In development |
+| **[Wavyn - Core](https://github.com/Wavyn-Software/Wavyn-Core)** | The React components, hooks and styles shared by all the apps. | |
 
-Both apps are for Windows, and their interface is in Spanish.
+The apps are for Windows, and their interface is in Spanish and English.
 
 ## Our story
 
@@ -26,7 +27,7 @@ I was streaming on Twitch and learning Node.js, and the timers, countdowns and b
 what I needed. So I built my own, controlled from a Stream Deck over WebSockets.
 
 Those small tools kept growing until they became Wavyn - APP. Wavyn - Moderation came next, for the people who look after the
-chat.
+chat, and now Wavyn - Droid brings Android apps to the stream.
 
 ## Built with
 
@@ -34,14 +35,15 @@ chat.
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 
-Rust runs the desktop app and its local server; React draws the interface and the overlays.
+Rust runs the desktop apps and their local servers; React draws the interface and the overlays.
 
 ## Get involved
 
 Found a bug or have an idea? Open an issue in the project it belongs to:
 [Wavyn - APP](https://github.com/Wavyn-Software/Wavyn-APP/issues) ·
 [Wavyn - Moderation](https://github.com/Wavyn-Software/Wavyn-Moderation/issues) ·
-[Wavyn-Core](https://github.com/Wavyn-Software/Wavyn-Core/issues).
+[Wavyn - Droid](https://github.com/Wavyn-Software/Wavyn-Droid/issues) ·
+[Wavyn - Core](https://github.com/Wavyn-Software/Wavyn-Core/issues).
 Pull requests are welcome, in Spanish or English.
 
 The code is licensed under GPL-3.0.
