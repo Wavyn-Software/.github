@@ -1,5 +1,7 @@
 <div align="center">
 
+<a href="https://github.com/Wavyn-Software/.github/blob/main/profile/README.md"><img src="https://raw.githubusercontent.com/Wavyn-Software/.github/main/profile/readme/flags/en.svg" height="16" alt=""> English</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/Wavyn-Software/.github/blob/main/profile/readme/README.es.md"><img src="https://raw.githubusercontent.com/Wavyn-Software/.github/main/profile/readme/flags/es.svg" height="16" alt=""> Español</a>
+
 # Wavyn Software
 
 **Free, open-source desktop tools for streamers and their moderators.**
