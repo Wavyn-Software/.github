@@ -16,7 +16,7 @@ Twitch · Kick · YouTube · OBS Studio
 | :--- | :--- | :--- |
 | **[Wavyn - APP](https://github.com/Wavyn-Software/Wavyn-APP)** | OBS overlays, alerts and a single chat for all your platforms, running on your own PC. | [Download](https://bcknd.xtomanuel.dev/wavyn-app/download) |
 | **[Wavyn - Moderation](https://github.com/Wavyn-Software/Wavyn-Moderation)** | Moderate the channels of other streamers, with their chats, activity and history in one window. | [Download](https://bcknd.xtomanuel.dev/wavyn-moderation/download) |
-| **[Wavyn - Droid](https://github.com/Wavyn-Software/Wavyn-Droid)** | Run Android apps on your PC and use them as video sources in OBS. | In development |
+| **[Wavyn - Droid](https://github.com/Wavyn-Software/Wavyn-Droid)** | Run Android apps on your PC and use them as video sources in OBS. | [Download](https://bcknd.xtomanuel.dev/wavyn-droid/download) |
 | **[Wavyn - Core](https://github.com/Wavyn-Software/Wavyn-Core)** | The React components, hooks and styles shared by all the apps. | |
 
 The apps are for Windows, and their interface is in Spanish and English.
