@@ -21,15 +21,34 @@ Twitch · Kick · YouTube · OBS Studio
 
 Las aplicaciones son para Windows, y su interfaz está en español e inglés.
 
+## Qué puedes hacer
+
+-   **Darle forma a tu directo**: las alertas, el chat, las encuestas, las predicciones y las pantallas de inicio, pausa y final son
+    fuentes de navegador para OBS. Las configuras en la aplicación y ves los cambios al momento.
+-   **Seguirlo todo desde un sitio**: los chats de Twitch, Kick y YouTube juntos, y la actividad del directo con filtros y buscador.
+    Los paneles también caben dentro de OBS, como paneles acoplables.
+-   **Facilitar la moderación**: tus moderadores tienen su propia aplicación, con el vídeo, el chat, la actividad y un historial
+    compartido de quién hizo qué.
+-   **Llevar las aplicaciones del móvil al directo**: abre aplicaciones de Android en tu PC y muéstralas en OBS, sin móvil ni
+    capturadora.
+
 ## Nuestra historia
 
 Wavyn empezó con una idea sencilla: **crear las herramientas que no encontraba.**
 
-Emitía en Twitch y estaba aprendiendo Node.js, y los temporizadores, las cuentas atrás y las fuentes de navegador que encontraba
-para OBS nunca hacían del todo lo que necesitaba. Así que hice las mías, y las controlaba desde un Stream Deck por WebSockets.
+Emitía en Twitch y tenía curiosidad por la programación, sobre todo por Node.js. Buscaba temporizadores, cuentas atrás y otras
+fuentes para OBS que pudiera usar y compartir con otros streamers, y muchas veces lo que necesitaba no existía. En vez de rendirme,
+lo hice yo: fuentes de navegador que se podían cambiar en directo, también desde un Stream Deck.
 
-Esas pequeñas herramientas fueron creciendo hasta convertirse en Wavyn - APP. Después llegó Wavyn - Moderation, para quienes
-cuidan del chat, y ahora Wavyn - Droid lleva las aplicaciones de Android al directo.
+Era una forma de aprender, en mi tiempo libre. Esas pequeñas herramientas fueron creciendo hasta convertirse en Wavyn - APP. Después
+llegó Wavyn - Moderation, para quienes cuidan del chat, y ahora Wavyn - Droid lleva las aplicaciones de Android al directo.
+
+## Por qué es gratis y abierto
+
+-   **Gratis, sin funciones de pago.** Wavyn se hace en mi tiempo libre, para que le sirva a la comunidad del streaming.
+-   **De código abierto.** Puedes leer el código de las aplicaciones, aprender de él, cambiarlo y ayudar a mejorarlo.
+-   **Siempre aprendiendo.** Cada versión está hecha con lo que sé en ese momento. Puede haber errores, y cada aviso ayuda a
+    corregirlos.
 
 ## Hecho con
 

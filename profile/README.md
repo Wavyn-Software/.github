@@ -21,15 +21,33 @@ Twitch · Kick · YouTube · OBS Studio
 
 The apps are for Windows, and their interface is in Spanish and English.
 
+## What you can do
+
+-   **Dress up your stream**: alerts, chat, polls, predictions and the starting, break and ending screens are browser sources for
+    OBS. You set them up in the app and see the changes right away.
+-   **Follow everything from one place**: the chats of Twitch, Kick and YouTube together, and the activity of the stream with
+    filters and search. The panels also fit inside OBS as docks.
+-   **Make moderating easier**: your moderators have their own app, with the video, the chat, the activity and a shared history of
+    who did what.
+-   **Bring your phone apps to the stream**: open Android apps on your PC and show them in OBS, without a phone or a capture card.
+
 ## Our story
 
 Wavyn started from a simple idea: **creating the tools I couldn't find.**
 
-I was streaming on Twitch and learning Node.js, and the timers, countdowns and browser sources I found for OBS never did quite
-what I needed. So I built my own, controlled from a Stream Deck over WebSockets.
+I was streaming on Twitch and curious about programming, above all Node.js. I looked for timers, countdowns and other sources for
+OBS that I could use and share with other streamers, and often what I needed simply didn't exist. Instead of giving up, I built it
+myself: browser sources that could be changed live, also from a Stream Deck.
 
-Those small tools kept growing until they became Wavyn - APP. Wavyn - Moderation came next, for the people who look after the
-chat, and now Wavyn - Droid brings Android apps to the stream.
+It was a way of learning, in my spare time. Those small tools kept growing until they became Wavyn - APP. Wavyn - Moderation came
+next, for the people who look after the chat, and now Wavyn - Droid brings Android apps to the stream.
+
+## Why it is free and open
+
+-   **Free, with no paid features.** Wavyn is made in my spare time, to be useful to the streaming community.
+-   **Open source.** You can read the code of the apps, learn from it, change it and help improve it.
+-   **Always learning.** Each version is made with what I know at the time. There may be mistakes, and every report helps to fix
+    them.
 
 ## Built with
 
