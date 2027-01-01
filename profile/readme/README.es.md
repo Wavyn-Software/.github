@@ -43,6 +43,8 @@ lo hice yo: fuentes de navegador que se podían cambiar en directo, también des
 Era una forma de aprender, en mi tiempo libre. Esas pequeñas herramientas fueron creciendo hasta convertirse en Wavyn - APP. Después
 llegó Wavyn - Moderation, para quienes cuidan del chat, y ahora Wavyn - Droid lleva las aplicaciones de Android al directo.
 
+El código inicial lo escribí a mano. Después se ha refactorizado, mejorado y optimizado usando IA.
+
 ## Por qué es gratis y abierto
 
 -   **Gratis, sin funciones de pago.** Wavyn se hace en mi tiempo libre, para que le sirva a la comunidad del streaming.

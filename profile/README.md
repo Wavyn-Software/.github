@@ -42,6 +42,8 @@ myself: browser sources that could be changed live, also from a Stream Deck.
 It was a way of learning, in my spare time. Those small tools kept growing until they became Wavyn - APP. Wavyn - Moderation came
 next, for the people who look after the chat, and now Wavyn - Droid brings Android apps to the stream.
 
+I wrote the initial code by hand. Since then, it has been refactored, improved and optimized using AI.
+
 ## Why it is free and open
 
 -   **Free, with no paid features.** Wavyn is made in my spare time, to be useful to the streaming community.
