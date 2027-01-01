@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/Wavyn-Software/.github/blob/main/profile/README.md"><img src="https://raw.githubusercontent.com/Wavyn-Software/.github/main/profile/readme/flags/en.svg" height="16" alt=""> English</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/Wavyn-Software/.github/blob/main/profile/readme/README.es.md"><img src="https://raw.githubusercontent.com/Wavyn-Software/.github/main/profile/readme/flags/es.svg" height="16" alt=""> Español</a>
+<a href="https://github.com/Wavyn-Software/.github/blob/main/profile/README.md"><img src="https://raw.githubusercontent.com/Wavyn-Software/.github/main/profile/readme/flags/en.svg" height="28" alt="English"></a> <a href="https://github.com/Wavyn-Software/.github/blob/main/profile/readme/README.es.md"><img src="https://raw.githubusercontent.com/Wavyn-Software/.github/main/profile/readme/flags/es-active.svg" height="28" alt="Español"></a>
 
 # Wavyn Software
 
@@ -14,9 +14,9 @@ Twitch · Kick · YouTube · OBS Studio
 
 | Proyecto | Qué hace | |
 | :--- | :--- | :--- |
-| **[Wavyn - APP](https://github.com/Wavyn-Software/Wavyn-APP)** | Overlays para OBS, alertas y un solo chat para todas tus plataformas, en tu propio PC. | [Descargar](https://bcknd.xtomanuel.dev/wavyn-app/download) |
-| **[Wavyn - Moderation](https://github.com/Wavyn-Software/Wavyn-Moderation)** | Modera los canales de otros streamers, con sus chats, su actividad y su historial en una ventana. | [Descargar](https://bcknd.xtomanuel.dev/wavyn-moderation/download) |
-| **[Wavyn - Droid](https://github.com/Wavyn-Software/Wavyn-Droid)** | Ejecuta aplicaciones de Android en tu PC y úsalas como fuentes de vídeo en OBS. | [Descargar](https://bcknd.xtomanuel.dev/wavyn-droid/download) |
+| **[Wavyn - APP](https://github.com/Wavyn-Software/Wavyn-APP)** | Overlays para OBS, alertas y un solo chat para todas tus plataformas, en tu propio PC. | [![Descargar](https://img.shields.io/badge/Descargar-3978f6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nI2ZmZic%2BPHBhdGggZD0nTTAgMGgxMXYxMUgwek0xMyAwaDExdjExSDEzek0wIDEzaDExdjExSDB6TTEzIDEzaDExdjExSDEzeicvPjwvc3ZnPg%3D%3D&logoColor=white)](https://bcknd.xtomanuel.dev/wavyn-app/download) |
+| **[Wavyn - Moderation](https://github.com/Wavyn-Software/Wavyn-Moderation)** | Modera los canales de otros streamers, con sus chats, su actividad y su historial en una ventana. | [![Descargar](https://img.shields.io/badge/Descargar-3978f6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nI2ZmZic%2BPHBhdGggZD0nTTAgMGgxMXYxMUgwek0xMyAwaDExdjExSDEzek0wIDEzaDExdjExSDB6TTEzIDEzaDExdjExSDEzeicvPjwvc3ZnPg%3D%3D&logoColor=white)](https://bcknd.xtomanuel.dev/wavyn-moderation/download) |
+| **[Wavyn - Droid](https://github.com/Wavyn-Software/Wavyn-Droid)** | Ejecuta aplicaciones de Android en tu PC y úsalas como fuentes de vídeo en OBS. | [![Descargar](https://img.shields.io/badge/Descargar-3978f6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nI2ZmZic%2BPHBhdGggZD0nTTAgMGgxMXYxMUgwek0xMyAwaDExdjExSDEzek0wIDEzaDExdjExSDB6TTEzIDEzaDExdjExSDEzeicvPjwvc3ZnPg%3D%3D&logoColor=white)](https://bcknd.xtomanuel.dev/wavyn-droid/download) |
 | **[Wavyn - Core](https://github.com/Wavyn-Software/Wavyn-Core)** | Los componentes de React, hooks y estilos que comparten todas las aplicaciones. | |
 
 Las aplicaciones son para Windows, y su interfaz está en español e inglés.
@@ -61,10 +61,12 @@ Rust se encarga de las aplicaciones de escritorio y sus servidores locales; Reac
 ## Participa
 
 ¿Has encontrado un error o tienes una idea? Abre un issue en el proyecto al que corresponda:
-[Wavyn - APP](https://github.com/Wavyn-Software/Wavyn-APP/issues) ·
-[Wavyn - Moderation](https://github.com/Wavyn-Software/Wavyn-Moderation/issues) ·
-[Wavyn - Droid](https://github.com/Wavyn-Software/Wavyn-Droid/issues) ·
-[Wavyn - Core](https://github.com/Wavyn-Software/Wavyn-Core/issues).
+
+[![Wavyn - APP](https://img.shields.io/badge/Wavyn_--_APP-7a5cff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Wavyn-Software/Wavyn-APP/issues)
+[![Wavyn - Moderation](https://img.shields.io/badge/Wavyn_--_Moderation-a04bff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Wavyn-Software/Wavyn-Moderation/issues)
+[![Wavyn - Droid](https://img.shields.io/badge/Wavyn_--_Droid-0f8a68?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Wavyn-Software/Wavyn-Droid/issues)
+[![Wavyn - Core](https://img.shields.io/badge/Wavyn_--_Core-3d8bff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Wavyn-Software/Wavyn-Core/issues)
+
 Los pull requests son bienvenidos, en español o en inglés.
 
 El código tiene licencia GPL-3.0.
@@ -75,6 +77,8 @@ El código tiene licencia GPL-3.0.
 
 <a href="https://github.com/XtoManuel"><img src="https://github.com/XtoManuel.png" width="72" height="72" alt="XtoManuel"></a>
 
-Creado y mantenido por **[XtoManuel](https://github.com/XtoManuel)**
+Creado y mantenido por
+
+[![XtoManuel](https://img.shields.io/badge/XtoManuel-30363d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XtoManuel)
 
 </div>
