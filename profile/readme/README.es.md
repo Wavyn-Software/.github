@@ -45,7 +45,24 @@ lo hice yo: fuentes de navegador que se podían cambiar en directo, también des
 Era una forma de aprender, en mi tiempo libre. Esas pequeñas herramientas fueron creciendo hasta convertirse en Wavyn - APP. Después
 llegó Wavyn - Moderation, para quienes cuidan del chat, y ahora Wavyn - Droid lleva las aplicaciones de Android al directo.
 
-El código inicial lo escribí a mano. Después se ha refactorizado, mejorado y optimizado usando IA.
+El código inicial de Wavyn - APP lo escribí a mano. Después ha ido creciendo con ayuda de la IA.
+
+## Qué he hecho yo y qué se ha hecho con IA
+
+Wavyn lo empecé yo, a mano, y ahora lo sigo con ayuda de la IA:
+
+| Sin IA | Con IA |
+| --- | --- |
+| La idea y las primeras herramientas para OBS. | Refactorizar, optimizar y corregir el código. |
+| El código inicial de Wavyn - APP. | Programar funciones nuevas y sus tests. |
+| Decidir qué se hace y cómo tiene que funcionar. | Las traducciones de los textos. |
+| Probarlo en la aplicación y pedir los cambios. | La documentación, los README, la web y el historial de cambios. |
+| Dar el visto bueno a cada versión. | El logo de Wavyn Software y las imágenes para redes sociales. |
+
+Wavyn - Moderation, Wavyn - Droid y Wavyn - Core llegaron después y se han hecho con ayuda de la IA desde el principio; los plugins
+para Stream Deck y Macro Deck, enteros con ella.
+
+La IA se equivoca, también al traducir. Si ves un error o un texto raro, [avisa](#participa).
 
 ## Por qué es gratis y abierto
 

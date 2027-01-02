@@ -44,7 +44,24 @@ myself: browser sources that could be changed live, also from a Stream Deck.
 It was a way of learning, in my spare time. Those small tools kept growing until they became Wavyn - APP. Wavyn - Moderation came
 next, for the people who look after the chat, and now Wavyn - Droid brings Android apps to the stream.
 
-I wrote the initial code by hand. Since then, it has been refactored, improved and optimized using AI.
+I wrote the initial code of Wavyn - APP by hand. Since then, it has kept growing with the help of AI.
+
+## What I made and what was made with AI
+
+I started Wavyn by hand, and now I carry on with the help of AI:
+
+| Without AI | With AI |
+| --- | --- |
+| The idea and the first tools for OBS. | Refactoring, optimizing and fixing the code. |
+| The initial code of Wavyn - APP. | Programming new features and their tests. |
+| Deciding what is made and how it has to work. | The translations of the texts. |
+| Trying it in the app and asking for changes. | The documentation, the READMEs, the website and the changelog. |
+| Approving each version. | The Wavyn Software logo and the images for social media. |
+
+Wavyn - Moderation, Wavyn - Droid and Wavyn - Core came later and have been made with the help of AI from the start; the plugins for
+Stream Deck and Macro Deck, entirely with it.
+
+AI makes mistakes, in translations too. If you find a bug or a text that sounds odd, [report it](#get-involved).
 
 ## Why it is free and open
 
